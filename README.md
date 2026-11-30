@@ -46,6 +46,9 @@
 и приложите скриншот.
 
 Перевод: **Komar**
+
+## Скриншоты
+
 <img width="2560" height="1440" alt="translate3" src="https://github.com/user-attachments/assets/30213050-4314-4bdd-a87e-a59dba5f0340" />
 <img width="2560" height="1440" alt="translate2" src="https://github.com/user-attachments/assets/9b545632-72db-466c-b67e-ff370fc7b66a" />
 <img width="2560" height="1440" alt="translate1" src="https://github.com/user-attachments/assets/828b757a-ebd5-4712-993a-530d38fa3d49" />
